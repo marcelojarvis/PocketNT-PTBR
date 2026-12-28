@@ -39,6 +39,8 @@ final class WindowsImage {
     static final WindowsImage[] ALL = {
             new WindowsImage(VERSION, BUILD_26H2, "en", "English", "English", "a59019b7-e04b-4a43-8182-4b30dbd9e1f2", "en-us", 6439436127L,
                     "72a1aa95966f4b077f97a048dcdbdc09166a9bb0b8a43effd384f3976783c77a", "ce3a21e81870f04c3a1513720945b02568165668"),
+            new WindowsImage(VERSION, BUILD_26H2, "pt", "Português (Brasil)", "Portuguese-Brazil", "a88db6c5-2f70-4f5e-8d0f-ac2d045622e4", "pt-br", 6418435708L,
+                    "703d180e7926c5f8925437f409908ed5168343c4369187a2a384d568e7796f4b", "81948dd27d38c122fe9c23680e2cb3407f757a79"),
             new WindowsImage(VERSION, BUILD_26H2, "zh", "简体中文", "Chinese-Simplified", "46ffa33a-ee7f-4ca7-83c8-1505e8816c76", "zh-cn", 6661209114L,
                     "b67c917daca0104ec1c01e35048f569026539d7f4ed082997d9200b7b055a795", "ba78411af7992462e79a5b2fc803c870c1cc4e9e"),
     };
@@ -75,7 +77,7 @@ final class WindowsImage {
         return ALL[0];
     }
 
-    /** The one for somebody who reads this. */
+    /** The one for somebody who reads this. Portuguese of the phone is the Brazilian image. */
     static WindowsImage of(Locale l) {
         return of(Language.script(l).equals("Hant") ? "zh-Hant" : l.getLanguage());
     }

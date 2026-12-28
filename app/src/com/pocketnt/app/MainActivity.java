@@ -111,6 +111,7 @@ public final class MainActivity extends PanelActivity {
         StartView v = start;
         if (v != null) v.ready();
         start = null;
+        FirstBoot.look(this);
         main.postDelayed(() -> {
             if (isDestroyed() || panel == null) return;
             showHint();
