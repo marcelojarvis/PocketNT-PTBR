@@ -19,6 +19,7 @@ Creation Tool downloads the same files when it makes installation media.
 | Language | File | SHA-256 |
 | --- | --- | --- |
 | English | [6.44 GB](http://dl.delivery.mp.microsoft.com/filestreamingservice/files/a59019b7-e04b-4a43-8182-4b30dbd9e1f2/26300.10251.261209-2346.26h2_ge_release_svc_refresh_CLIENTCONSUMER_RET_A64FRE_en-us.esd) | `72a1aa95966f4b077f97a048dcdbdc09166a9bb0b8a43effd384f3976783c77a` |
+| Portuguese (Brazil) | [6.42 GB](http://dl.delivery.mp.microsoft.com/filestreamingservice/files/a88db6c5-2f70-4f5e-8d0f-ac2d045622e4/26300.10251.261209-2346.26h2_ge_release_svc_refresh_CLIENTCONSUMER_RET_A64FRE_pt-br.esd) | `703d180e7926c5f8925437f409908ed5168343c4369187a2a384d568e7796f4b` |
 | Chinese (Simplified) | [6.66 GB](http://dl.delivery.mp.microsoft.com/filestreamingservice/files/46ffa33a-ee7f-4ca7-83c8-1505e8816c76/26300.10251.261209-2346.26h2_ge_release_svc_refresh_CLIENTCONSUMER_RET_A64FRE_zh-cn.esd) | `b67c917daca0104ec1c01e35048f569026539d7f4ed082997d9200b7b055a795` |
 
 The app takes these files only, and checks every byte before it installs: the server's connection is not encrypted.

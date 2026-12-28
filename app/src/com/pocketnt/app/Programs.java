@@ -40,6 +40,8 @@ final class Programs {
         new Program("notepadpp", "Notepad++", R.string.program_text, "notepadpp.zip", "Notepad++/notepad++.exe",
                 8, 60, "de0c5d1f15ccbdeac05421e1c282cb3d7e2da97bac674efa576d8ace04a5f20b", "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.portable.arm64.zip"),
         SEVEN_ZIP,
+        new Program("winrar", "WinRAR", R.string.program_archives, "winrar.exe", "WinRAR/WinRAR.exe",
+                6, 40, "24b966a6810e48d0d867b9bc1147c52020339eacfa121c087b1fdcb4a6e4bfbe", "https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-730br.exe"),
     };
 
     private final PanelActivity a;

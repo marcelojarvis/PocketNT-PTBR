@@ -38,6 +38,18 @@ rd /s /q vlc
 del vlc.7z
 goto done
 
+:winrar
+rem The x64 installer, silent. If it cannot run, 7-Zip takes the files out.
+start /wait winrar.exe /S
+if exist "%ProgramFiles%\WinRAR\WinRAR.exe" goto winrar_icons
+if not exist %Z% goto failed
+%Z% x -y -bso0 -bsp1 winrar.exe -o"%ProgramFiles%\WinRAR" || goto failed
+if not exist "%ProgramFiles%\WinRAR\WinRAR.exe" goto failed
+:winrar_icons
+call :icon "WinRAR" "%ProgramFiles%\WinRAR\WinRAR.exe"
+del winrar.exe
+goto done
+
 :chrome
 rem An MSI with an installer, with an archive, with another installer, with the browser.
 rd /s /q chrome 2>nul

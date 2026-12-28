@@ -9,7 +9,7 @@ Last tested with PocketNT 0.2.5 and Windows 11 26H2. The website has [the same l
 
 ## With one tap
 
-**Get programs** in the menu installs Google Chrome, VLC, Notepad++ and 7-Zip. The app downloads each from its maker's own site and
+**Get programs** in the menu installs Google Chrome, VLC, Notepad++, 7-Zip and WinRAR. The app downloads each from its maker's own site and
 unpacks it inside Windows ([get.cmd](../app/res/raw/get.cmd)), so a 32-bit installer is no obstacle, and puts it on
 the desktop and in Start. Everything but Chrome, which is always the newest, is checked against a known SHA-256. Chrome installed
 this way does not update itself: install it again for a newer one.

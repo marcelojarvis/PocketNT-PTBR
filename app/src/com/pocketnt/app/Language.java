@@ -49,10 +49,13 @@ final class Language {
                 .setNegativeButton(R.string.cancel, null).show();
     }
 
-    /** Chinese is two of our languages, one for each way to write it; of the others the country does not matter. */
+    /** Chinese is two of our languages, one for each way to write it; Portuguese in Brazil is its own; of the others the country does not matter. */
     private static boolean same(Locale ours, Locale chosen) {
-        return ours.getLanguage().equals(chosen.getLanguage())
-                && (ours.getScript().isEmpty() || ours.getScript().equals(script(chosen)));
+        if (!ours.getLanguage().equals(chosen.getLanguage())) return false;
+        if (!ours.getScript().isEmpty() && !ours.getScript().equals(script(chosen))) return false;
+        if (ours.getLanguage().equals("pt"))
+            return "BR".equalsIgnoreCase(ours.getCountry()) == "BR".equalsIgnoreCase(chosen.getCountry());
+        return true;
     }
 
     /** Hant or Hans for Chinese, also where only the country says so. */
